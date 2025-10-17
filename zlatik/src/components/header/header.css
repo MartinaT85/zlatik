@@ -1,0 +1,18 @@
+.header-nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 1rem;
+    :last-child {
+      margin-left: auto;
+    }
+  }
+  .header-nav-links {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .header-nav-links a.active {
+    color: #646cff;
+    text-decoration: underline;
+  }
