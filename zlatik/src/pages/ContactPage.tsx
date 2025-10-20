@@ -1,8 +1,11 @@
+import Seo from "../seo/Seo"
+
 const ContactPage = () => {
   return (
-    <div>
+    <>
+      <Seo title="Contact" description="Contact page" />
       <h1>ContactPage</h1>
-    </div>
+    </>
   )
 }
 
